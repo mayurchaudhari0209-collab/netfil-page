@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A cinematic streaming website demo." />
+  <title>NETFLIX — Watch Shows & Movies</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="hero-backdrop"></div>
+  <header class="topbar">
+    <a class="logo" href="#" aria-label="Netflix home">NETFLIX</a>
+    <nav class="main-nav">
+      <a class="active" href="#home">Home</a><a href="#series">TV Shows</a><a href="#movies">Movies</a>
+      <a href="#popular">New & Popular</a><a href="#my-list">My List</a>
+    </nav>
+    <div class="nav-right">
+      <button class="icon-btn" aria-label="Search" id="search-toggle">⌕</button>
+      <input id="search-input" class="search-input" type="search" placeholder="Titles, people, genres" />
+      <span class="kids">Kids</span>
+      <button class="icon-btn" aria-label="Notifications">♧</button>
+      <button class="profile" aria-label="Profile"><span>MC</span><i>▾</i></button>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow"><span class="n-mark">N</span> SERIES</p>
+        <h1>THE<br><span>LAST</span> FRONTIER</h1>
+        <div class="hero-meta"><span class="match">98% Match</span><span>2026</span><span class="rating">16+</span><span>2 Seasons</span><span class="quality">4K</span></div>
+        <p class="hero-description">When a remote colony goes silent, one crew is sent beyond the edge of known space. What they discover will change humanity forever.</p>
+        <div class="hero-actions">
+          <button class="btn btn-light" id="play-feature">▶ <span>Play</span></button>
+          <button class="btn btn-muted" id="more-info">ⓘ <span>More Info</span></button>
+        </div>
+      </div>
+      <div class="hero-bottom-fade"></div>
+      <div class="age-tag"><span>16+</span></div>
+    </section>
+
+    <section class="content-section continue-section">
+      <div class="section-heading"><h2>Continue Watching</h2><a href="#">Explore All <span>›</span></a></div>
+      <div class="cards continue-cards">
+        <article class="title-card progress-card" data-title="The Silent Sea">
+          <div class="poster poster-sea"><span class="poster-brand">N</span><span class="poster-name">THE<br>SILENT SEA</span><button class="card-play">▶</button></div>
+          <div class="progress"><i style="width:68%"></i></div>
+          <div class="card-caption"><strong>The Silent Sea</strong><span>1 Season · Episode 6</span></div>
+        </article>
+        <article class="title-card progress-card" data-title="Night Agent">
+          <div class="poster poster-agent"><span class="poster-brand">N</span><span class="poster-name">NIGHT<br>AGENT</span><button class="card-play">▶</button></div>
+          <div class="progress"><i style="width:34%"></i></div>
+          <div class="card-caption"><strong>The Night Agent</strong><span>Season 2 · Episode 3</span></div>
+        </article>
+        <article class="title-card progress-card" data-title="Our Planet">
+          <div class="poster poster-planet"><span class="poster-brand">N</span><span class="poster-name">OUR<br>PLANET</span><button class="card-play">▶</button></div>
+          <div class="progress"><i style="width:82%"></i></div>
+          <div class="card-caption"><strong>Our Planet</strong><span>Limited Series · Episode 4</span></div>
+        </article>
+        <article class="title-card progress-card" data-title="Extraction">
+          <div class="poster poster-extract"><span class="poster-brand">N</span><span class="poster-name">EXTRACTION</span><button class="card-play">▶</button></div>
+          <div class="progress"><i style="width:51%"></i></div>
+          <div class="card-caption"><strong>Extraction</strong><span>Movie · 1h 12m left</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="content-section" id="popular">
+      <div class="section-heading"><h2>Trending Now</h2><a href="#">See all <span>›</span></a></div>
+      <div class="cards poster-row">
+        <article class="title-card" data-title="Wednesday"><div class="poster poster-wed"><b class="rank">1</b><span class="poster-brand">N</span><span class="poster-name">WEDNESDAY</span></div><div class="card-caption"><strong>Wednesday</strong><span>Dark comedy · Mystery</span></div></article>
+        <article class="title-card" data-title="Squid Game"><div class="poster poster-squid"><b class="rank">2</b><span class="poster-brand">N</span><span class="poster-name">SQUID<br>GAME</span></div><div class="card-caption"><strong>Squid Game</strong><span>Thriller · Drama</span></div></article>
+        <article class="title-card" data-title="One Piece"><div class="poster poster-piece"><b class="rank">3</b><span class="poster-brand">N</span><span class="poster-name">ONE<br>PIECE</span></div><div class="card-caption"><strong>ONE PIECE</strong><span>Adventure · Fantasy</span></div></article>
+        <article class="title-card" data-title="The Witcher"><div class="poster poster-witch"><b class="rank">4</b><span class="poster-brand">N</span><span class="poster-name">THE WITCHER</span></div><div class="card-caption"><strong>The Witcher</strong><span>Fantasy · Action</span></div></article>
+        <article class="title-card" data-title="Lupin"><div class="poster poster-lupin"><b class="rank">5</b><span class="poster-brand">N</span><span class="poster-name">LUPIN</span></div><div class="card-caption"><strong>Lupin</strong><span>Crime · Mystery</span></div></article>
+      </div>
+    </section>
+
+    <section class="content-section" id="series">
+      <div class="section-heading"><h2>Popular on Netflix</h2><a href="#">Explore All <span>›</span></a></div>
+      <div class="cards landscape-row">
+        <article class="title-card" data-title="Stranger Things"><div class="landscape landscape-one"><span class="poster-brand">N</span><b>STRANGER THINGS</b></div><div class="card-caption"><strong>Stranger Things</strong><span>Supernatural · Suspense</span></div></article>
+        <article class="title-card" data-title="Money Heist"><div class="landscape landscape-two"><span class="poster-brand">N</span><b>MONEY HEIST</b></div><div class="card-caption"><strong>Money Heist</strong><span>Crime · Thriller</span></div></article>
+        <article class="title-card" data-title="Dark"><div class="landscape landscape-three"><span class="poster-brand">N</span><b>DARK</b></div><div class="card-caption"><strong>Dark</strong><span>Sci-fi · Mystery</span></div></article>
+        <article class="title-card" data-title="The Crown"><div class="landscape landscape-four"><span class="poster-brand">N</span><b>THE CROWN</b></div><div class="card-caption"><strong>The Crown</strong><span>Drama · History</span></div></article>
+      </div>
+    </section>
+
+    <section class="content-section" id="movies">
+      <div class="section-heading"><h2>Because You Watched Action Thrillers</h2><a href="#">See all <span>›</span></a></div>
+      <div class="cards landscape-row">
+        <article class="title-card" data-title="The Gray Man"><div class="landscape action-one"><span class="poster-brand">N</span><b>THE GRAY MAN</b></div><div class="card-caption"><strong>The Gray Man</strong><span>Action · Spy</span></div></article>
+        <article class="title-card" data-title="Rebel Ridge"><div class="landscape action-two"><span class="poster-brand">N</span><b>REBEL RIDGE</b></div><div class="card-caption"><strong>Rebel Ridge</strong><span>Action · Crime</span></div></article>
+        <article class="title-card" data-title="Carry-On"><div class="landscape action-three"><span class="poster-brand">N</span><b>CARRY-ON</b></div><div class="card-caption"><strong>Carry-On</strong><span>Action · Suspense</span></div></article>
+        <article class="title-card" data-title="The Mother"><div class="landscape action-four"><span class="poster-brand">N</span><b>THE MOTHER</b></div><div class="card-caption"><strong>The Mother</strong><span>Action · Drama</span></div></article>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="socials">f　◎　▶　𝕏</div><div class="footer-links"><a href="#">Audio Description</a><a href="#">Help Center</a><a href="#">Gift Cards</a><a href="#">Media Center</a><a href="#">Investor Relations</a><a href="#">Jobs</a><a href="#">Terms of Use</a><a href="#">Privacy</a><a href="#">Legal Notices</a><a href="#">Cookie Preferences</a><a href="#">Corporate Information</a><a href="#">Contact Us</a></div><button class="service-code">Service Code</button><p>© 1997-2026 Netflix, Inc. · Streaming UI demo for learning purposes.</p></footer>
+
+  <div class="modal" id="info-modal" aria-hidden="true">
+    <div class="modal-panel"><button class="modal-close" id="modal-close">✕</button><div class="modal-art"><span>NETFLIX</span><h2>THE LAST FRONTIER</h2></div><div class="modal-body"><div class="hero-meta"><span class="match">98% Match</span><span>2026</span><span class="rating">16+</span><span>2 Seasons</span></div><p>A remote colony has gone silent. A rescue crew ventures into deep space and uncovers a mystery that could change humanity's future.</p><p class="muted">Sci-Fi · Adventure · Mystery · Suspense</p><button class="btn btn-light" id="modal-play">▶ Play</button></div></div>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
